@@ -1,0 +1,17 @@
+name: Improvement idea
+description: Suggest a clearer explanation or a useful addition to the guide
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help learners?
+    validations:
+      required: true
